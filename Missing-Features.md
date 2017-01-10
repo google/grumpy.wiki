@@ -1,14 +1,18 @@
 ## Language features
 
-* [ ] decorators
+* [ ] [decorators](https://github.com/google/grumpy/issues/72)
 * [x] lambdas
+* [ ] [pow operator](https://github.com/google/grumpy/issues/36)
 
 ## Builtins
 
 * [x] `globals()`
 * [ ] `locals()`
+* [ ] [`sorted()`](https://github.com/google/grumpy/issues/16)
 
 ## Standard libraries
 
-* [ ] io
+* [ ] [io](https://github.com/google/grumpy/issues/81)
   * [x] abc
+* [ ] collections
+  * [ ] [namedtuple](https://github.com/google/grumpy/issues/29)
