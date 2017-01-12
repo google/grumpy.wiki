@@ -8,11 +8,13 @@
 
 * [x] `globals()`
 * [ ] `locals()`
+* [ ] `map()`
 * [ ] [`sorted()`](https://github.com/google/grumpy/issues/16)
 
 ## Standard libraries
 
-* [ ] [io](https://github.com/google/grumpy/issues/81)
-  * [x] abc
+* [ ] argparse
 * [ ] collections
-  * [ ] [namedtuple](https://github.com/google/grumpy/issues/29)
+  * [ ] [namedtuple](https://github.com/google/grumpy/issues/29)* [ ] [io](https://github.com/google/grumpy/issues/81)
+  * [x] abc
+* [x] string
