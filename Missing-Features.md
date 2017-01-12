@@ -3,6 +3,8 @@
 * [ ] [decorators](https://github.com/google/grumpy/issues/72)
 * [x] lambdas
 * [ ] [pow operator](https://github.com/google/grumpy/issues/36)
+* [ ] [relative imports](https://github.com/google/grumpy/issues/62)
+* [ ] [importing module members](https://github.com/google/grumpy/issues/99)
 
 ## Builtins
 
