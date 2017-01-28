@@ -1,8 +1,8 @@
 ## Language features
 
-* [ ] [decorators](https://github.com/google/grumpy/issues/72)
+* [x] [decorators](https://github.com/google/grumpy/issues/72)
 * [x] lambdas
-* [ ] [pow operator](https://github.com/google/grumpy/issues/36)
+* [x] [pow operator](https://github.com/google/grumpy/issues/36)
 * [ ] [relative imports](https://github.com/google/grumpy/issues/62)
 * [ ] [importing module members](https://github.com/google/grumpy/issues/99)
 * [ ] wildcard import
@@ -28,10 +28,10 @@
 * [ ] asyncore
 * [ ] atexit
 * [ ] audioop
-* [ ] base64
+* [x] base64
 * [ ] BaseHTTPServer
 * [ ] bdb
-* [ ] binascii
+* [x] binascii
 * [ ] binhex
 * [ ] bisect
 * [ ] bsddb
@@ -52,23 +52,23 @@
 * [ ] colorsys
 * [ ] compileall
 * [ ] ConfigParser
-* [ ] contextlib
+* [x] contextlib
 * [ ] Cookie
 * [ ] cookielib
-* [ ] copy
-* [ ] copy_reg
+* [x] copy
+* [x] copy_reg
 * [ ] cPickle
 * [ ] cProfile
 * [ ] crypt
 * [ ] cStringIO
-* [ ] csv
+* [x] csv
 * [ ] ctypes
 * [ ] curses
 * [ ] datetime
 * [ ] dbhash
 * [ ] dbm
 * [ ] decimal
-* [ ] difflib
+* [x] difflib
 * [ ] dis
 * [ ] distutils
 * [ ] doctest
@@ -79,30 +79,30 @@
 * [ ] email
 * [ ] encodings
 * [ ] ensurepip
-* [ ] errno
-* [ ] exceptions
+* [x] errno
+* [x] exceptions
 * [ ] fcntl
 * [ ] filecmp
 * [ ] fileinput
 * [ ] findertools
-* [ ] fnmatch
+* [x] fnmatch
 * [ ] formatter
 * [ ] fpectl
 * [ ] fractions
 * [ ] ftplib
-* [ ] functools
+* [x] functools
 * [ ] future_builtins
 * [ ] gc
 * [ ] gdbm
 * [ ] gensuitemodule
-* [ ] getopt
+* [x] getopt
 * [ ] getpass
 * [ ] gettext
-* [ ] glob
+* [x] glob
 * [ ] grp
 * [ ] gzip
 * [ ] hashlib
-* [ ] heapq
+* [x] heapq
 * [ ] hmac
 * [ ] hotshot
 * [ ] htmlentitydefs
@@ -115,19 +115,19 @@
 * [ ] imputil
 * [ ] inspect
 * [ ] [io](https://github.com/google/grumpy/issues/81)
-* [ ] itertools
-* [ ] json
-* [ ] keyword
+* [x] itertools
+* [x] json
+* [x] keyword
 * [ ] lib2to3
-* [ ] linecache
+* [x] linecache
 * [ ] locale
 * [ ] logging
 * [ ] macpath
 * [ ] mailbox
 * [ ] mailcap
 * [ ] marshal
-* [ ] math
-* [ ] md5
+* [x] math
+* [x] md5
 * [ ] mhlib
 * [ ] mimetools
 * [ ] mimetypes
@@ -141,8 +141,8 @@
 * [ ] netrc
 * [ ] nntplib
 * [ ] numbers
-* [ ] operator
-* [ ] optparse
+* [x] operator
+* [x] optparse
 * [ ] os
 * [ ] parser
 * [ ] pdb
@@ -156,7 +156,7 @@
 * [ ] poplib
 * [ ] posix
 * [ ] posixfile
-* [ ] pprint
+* [x] pprint
 * [ ] profile
 * [ ] pstats
 * [ ] pty
@@ -166,7 +166,7 @@
 * [ ] pydoc
 * [ ] Queue
 * [ ] quopri
-* [ ] random
+* [x] random
 * [x] re
 * [ ] readline
 * [ ] resource
@@ -178,7 +178,7 @@
 * [ ] sched
 * [ ] ScrolledText
 * [ ] select
-* [ ] sha
+* [x] sha
 * [ ] shelve
 * [ ] shlex
 * [ ] shutil
@@ -194,17 +194,17 @@
 * [ ] spwd
 * [ ] sqlite3
 * [ ] ssl
-* [ ] stat
+* [x] stat
 * [ ] statvfs
 * [x] string
-* [ ] StringIO
+* [x] StringIO
 * [ ] stringprep
-* [ ] struct
+* [x] struct
 * [ ] subprocess
 * [ ] sunau
 * [ ] symbol
 * [ ] symtable
-* [ ] sys
+* [x] sys
 * [ ] sysconfig
 * [ ] syslog
 * [ ] tabnanny
@@ -214,34 +214,34 @@
 * [ ] termios
 * [ ] test
 * [x] textwrap
-* [ ] thread
-* [ ] threading
-* [ ] time
+* [x] thread
+* [x] threading
+* [x] time
 * [ ] timeit
 * [ ] Tix
 * [ ] Tkinter
 * [ ] token
 * [ ] tokenize
 * [ ] trace
-* [ ] traceback
+* [x] traceback
 * [ ] ttk
 * [ ] tty
 * [ ] turtle
-* [ ] types
+* [x] types
 * [ ] unicodedata
-* [ ] unittest
+* [x] unittest
 * [ ] urllib
 * [ ] urllib2
-* [ ] urlparse
+* [x] urlparse
 * [ ] user
-* [ ] UserDict
-* [ ] UserList
-* [ ] UserString
+* [x] UserDict
+* [x] UserList
+* [x] UserString
 * [ ] uu
 * [ ] uuid
-* [ ] warnings
+* [x] warnings
 * [ ] wave
-* [ ] weakref
+* [x] weakref
 * [ ] webbrowser
 * [ ] whichdb
 * [ ] wsgiref
