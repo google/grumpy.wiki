@@ -7,16 +7,34 @@
 * [x] [importing module members](https://github.com/google/grumpy/issues/99)
 * [ ] wildcard import
 
+## Builtins
+
+ * [ ] BufferError
+ * [ ] FloatingPointError
+ * [ ] GeneratorExit
+ * [ ] KeyboardInterrupt
+ * [ ] UnicodeTranslateError
+ * [ ] apply()
+ * [ ] buffer
+ * [ ] bytearray
+ * [ ] coerce()
+ * [ ] filter()
+ * [ ] format()
+ * [x] globals()
+ * [ ] input()
+ * [ ] intern()
+ * [ ] locals()
+ * [x] map()
+ * [ ] memoryview
+ * [ ] pow()
+ * [ ] reduce()
+ * [ ] reload()
+ * [ ] reversed
+ * [x] [sorted()](https://github.com/google/grumpy/issues/16)
+ * [ ] vars()
+
 ## Standard libraries
 
-* [ ] \_\_builtin__
- * [ ] `filter()`
- * [x] `globals()`
- * [ ] `locals()`
- * [x] `map()`
- * [x] [`sorted()`](https://github.com/google/grumpy/issues/16)
-* [ ] \_\_future__
-* [x] \_\_main__
 * [ ] _winreg
 * [x] abc
 * [ ] aifc
