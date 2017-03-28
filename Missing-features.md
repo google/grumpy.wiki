@@ -4,7 +4,7 @@
 * [x] lambdas
 * [x] [pow operator](https://github.com/google/grumpy/issues/36)
 * [ ] [relative imports](https://github.com/google/grumpy/issues/62)
-* [ ] [importing module members](https://github.com/google/grumpy/issues/99)
+* [x] [importing module members](https://github.com/google/grumpy/issues/99)
 * [ ] wildcard import
 
 ## Standard libraries
@@ -14,7 +14,7 @@
  * [x] `globals()`
  * [ ] `locals()`
  * [x] `map()`
- * [ ] [`sorted()`](https://github.com/google/grumpy/issues/16)
+ * [x] [`sorted()`](https://github.com/google/grumpy/issues/16)
 * [ ] \_\_future__
 * [x] \_\_main__
 * [ ] _winreg
@@ -33,7 +33,7 @@
 * [ ] bdb
 * [x] binascii
 * [ ] binhex
-* [ ] bisect
+* [x] bisect
 * [ ] bsddb
 * [ ] bz2
 * [ ] calendar
@@ -64,7 +64,7 @@
 * [x] csv
 * [ ] ctypes
 * [ ] curses
-* [ ] datetime
+* [x] datetime
 * [ ] dbhash
 * [ ] dbm
 * [ ] decimal
@@ -143,7 +143,7 @@
 * [ ] numbers
 * [x] operator
 * [x] optparse
-* [ ] os
+* [x] os
 * [ ] parser
 * [ ] pdb
 * [ ] pickle
