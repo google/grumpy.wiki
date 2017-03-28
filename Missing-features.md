@@ -1,4 +1,4 @@
-## Language features
+## Language features 
 
 * [x] [decorators](https://github.com/google/grumpy/issues/72)
 * [x] lambdas
