@@ -9,14 +9,20 @@
 
 ## Builtins
 
+### Types
+
+ * [ ] buffer
  * [ ] BufferError
+ * [ ] bytearray
  * [ ] FloatingPointError
  * [ ] GeneratorExit
  * [ ] KeyboardInterrupt
+ * [ ] memoryview
  * [ ] UnicodeTranslateError
+
+### Functions
+
  * [ ] apply()
- * [ ] buffer
- * [ ] bytearray
  * [ ] coerce()
  * [ ] filter()
  * [ ] format()
@@ -25,7 +31,6 @@
  * [ ] intern()
  * [ ] locals()
  * [x] map()
- * [ ] memoryview
  * [ ] pow()
  * [ ] reduce()
  * [ ] reload()
