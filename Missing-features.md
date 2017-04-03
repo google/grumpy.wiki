@@ -34,7 +34,8 @@
  * [ ] pow()
  * [ ] reduce()
  * [ ] reload()
- * [ ] reversed
+ * [ ] reversed()
+ * [x] round()
  * [x] [sorted()](https://github.com/google/grumpy/issues/16)
  * [ ] vars()
 
@@ -72,7 +73,7 @@
 * [ ] codeop
 * [x] collections
  * [ ] [namedtuple](https://github.com/google/grumpy/issues/29)
-* [ ] colorsys
+* [x] colorsys
 * [ ] compileall
 * [ ] ConfigParser
 * [x] contextlib
