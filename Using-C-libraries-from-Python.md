@@ -19,7 +19,7 @@ Build the package using the build subdirectory as your GOPATH:
 
     GOPATH=$PWD/build go build cmath
 
-## Import Go packages from Python
+## Import the Go package from Python
 
 Now your C code is accessible from a Go package. Grumpy allows you to import and use Go packages from Python, so we can use this capability to (indirectly) run C code you wrapped:
 
