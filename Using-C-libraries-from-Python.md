@@ -17,7 +17,7 @@ Using cgo is discussed extensively [elsewhere](https://blog.golang.org/c-go-cgo)
 
 Build the package using the build subdirectory as your GOPATH:
 
-`GOPATH=$PWD/build go build cmath`
+    GOPATH=$PWD/build go build cmath
 
 ## Import Go packages from Python
 
@@ -25,3 +25,7 @@ Now your C code is accessible from a Go package. Grumpy allows you to import and
 
     $ echo "from __go__.cmath import Sqrt; print Sqrt(81)" | make run
     9.0
+
+## Gotchas
+
+Since C and Go have very different memory management strategies, it's very easy to cause problems by passing Go pointers into C and vice versa. It's important to be aware of where pointers end up. For more details, see the [cgo command docs](https://golang.org/cmd/cgo/#hdr-Passing_pointers).
