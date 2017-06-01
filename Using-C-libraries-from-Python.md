@@ -1,4 +1,4 @@
-Although using CPython extension modules is not supported by Grumpy, it is still possible to use C libraries. In a nutshell, this is done by wrapping the C library using [cgo](https://blog.golang.org/c-go-cgo), and then using the Go package from Python via native imports.
+Although using CPython extension modules is not supported by Grumpy, it is still possible to use C libraries. In a nutshell, this is done by wrapping the C library using [cgo](https://blog.golang.org/c-go-cgo), and then using the Go package from Python via Grumpy native imports.
 
 ## Wrapping C code
 
