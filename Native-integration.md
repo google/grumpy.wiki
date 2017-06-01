@@ -1,6 +1,6 @@
 Grumpy allows you to access Go functions, variables and types directly from Python by importing Go packages similar to normal Python modules. The symbols accessed via "native imports" are normal Python objects that have methods and can be passed around just like any other object.
 
-## Importing Go package members
+## Go Functions
 
 Conceptually, all Go imports are imported from the `__go__` package. For example:
 
