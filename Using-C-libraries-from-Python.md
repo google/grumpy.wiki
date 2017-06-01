@@ -21,7 +21,7 @@ Build the package using the build subdirectory as your GOPATH:
 
 ## Import the Go package from Python
 
-Now your C code is accessible from a Go package. Grumpy allows you to import and use Go packages from Python, so we can use this capability to (indirectly) run C code you wrapped:
+Now your C code is accessible from a Go package. Grumpy allows you to import and use Go packages from Python using the native import mechanism, so we can (indirectly) call the C function you wrapped:
 
     $ echo "from __go__.cmath import Sqrt; print Sqrt(81)" | make run
     9.0
