@@ -1,6 +1,6 @@
 Although using CPython extension modules is not supported by Grumpy, it is still possible to use C libraries. In a nutshell, this is done by wrapping the C library using cgo, and then using the Go package from Python via Grumpy native imports.
 
-## Wrapping C code
+## Wrap your C library
 
 Using cgo is discussed extensively [elsewhere](https://blog.golang.org/c-go-cgo) so I won't go into too many details. First, create a file called build/src/cmath/cmath.go (all files and commands will be relative to the Grumpy source tree) containing the following code:
 
