@@ -14,6 +14,8 @@ The following snippet demonstrates two capabilities of Grumpy native integration
     from __go__.time import Now
     print Now().Date()
 
+The code above will print a tuple containing (year, month, day), like: `(2017, 6, 2)`.
+
 ## Limitations
 
 ### Package members must be individually imported
