@@ -7,3 +7,4 @@ Rather than rewrite each Python standard library specifically for Grumpy, we can
 * Grumpy does not support C extensions so libraries written this way in CPython will need to come from elsewhere
 * Ideally copied sources should be left in an unchanged state but if changes are required, they should be done in a way that produces a small diff
 * Code that does not work yet can be commented out from copied sources
+* Most CPython and PyPy standard library modules have tests and these tests should be included in the pull request for the module
