@@ -3,7 +3,7 @@
 * [x] [decorators](https://github.com/google/grumpy/issues/72)
 * [x] lambdas
 * [x] [pow operator](https://github.com/google/grumpy/issues/36)
-* [ ] [relative imports](https://github.com/google/grumpy/issues/62)
+* [x] [relative imports](https://github.com/google/grumpy/issues/62)
 * [x] [importing module members](https://github.com/google/grumpy/issues/99)
 * [ ] wildcard import
 
@@ -13,7 +13,7 @@
 
  * [ ] buffer
  * [ ] BufferError
- * [ ] bytearray
+ * [x] bytearray
  * [ ] FloatingPointError
  * [ ] GeneratorExit
  * [ ] KeyboardInterrupt
@@ -153,7 +153,7 @@
 * [x] math
 * [x] md5
 * [ ] mhlib
-* [ ] mimetools
+* [x] mimetools
 * [ ] mimetypes
 * [ ] MimeWriter
 * [ ] mimify
@@ -161,7 +161,7 @@
 * [ ] modulefinder
 * [ ] multifile
 * [ ] multiprocessing
-* [ ] mutex
+* [x] mutex
 * [ ] netrc
 * [ ] nntplib
 * [ ] numbers
@@ -189,17 +189,17 @@
 * [ ] pyclbr
 * [ ] pydoc
 * [ ] Queue
-* [ ] quopri
+* [x] quopri
 * [x] random
 * [x] re
 * [ ] readline
 * [ ] resource
 * [ ] rexec
-* [ ] rfc822
+* [x] rfc822
 * [ ] rlcompleter
 * [ ] robotparser
 * [ ] runpy
-* [ ] sched
+* [x] sched
 * [ ] ScrolledText
 * [ ] select
 * [x] sha
@@ -261,7 +261,7 @@
 * [x] UserDict
 * [x] UserList
 * [x] UserString
-* [ ] uu
+* [x] uu
 * [ ] uuid
 * [x] warnings
 * [ ] wave
